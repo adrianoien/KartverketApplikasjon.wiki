@@ -1,1 +1,1 @@
-Welcome to the KartverketApplikasjon wiki!
+Velkommen til KartverketApplikasjon wiki!
